@@ -1,0 +1,18 @@
+[ req ]
+prompt = no
+distinguished_name = req_distinguished_name
+req_extensions = req_ext
+
+[ req_distinguished_name ]
+C = PS
+ST = West Bank
+L = Ramallah
+O = Birzeit
+CN = httpbin.org
+
+[ req_ext ]
+subjectAltName = @alt_names
+
+[alt_names]
+DNS.1 = httpbin.org
+DNS.2 = www.httpbin.org

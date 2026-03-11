@@ -1,0 +1,105 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 4097 (0x1001)
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=PS, ST=West Bank, L=Ramallah, O=Birzeit, OU=BZU, CN=SajaYara/emailAddress=SajaYara@gmail.com
+        Validity
+            Not Before: Dec 29 13:44:59 2025 GMT
+            Not After : Dec 27 13:44:59 2035 GMT
+        Subject: C=PS, ST=West Bank, O=Birzeit, CN=www.SajaYara.com
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                RSA Public-Key: (2048 bit)
+                Modulus:
+                    00:c8:99:71:92:9b:4c:e3:06:c9:b6:73:a7:18:ab:
+                    8c:b4:1d:9b:3f:3c:ae:5d:76:0d:a5:56:cc:f6:3a:
+                    a8:a5:04:df:65:d3:d1:15:d2:ed:15:d9:ca:fb:9b:
+                    4a:ae:70:c9:60:2a:ba:88:25:d0:fa:6d:67:cc:cd:
+                    42:8f:75:cd:fd:78:9e:f6:3d:d8:fd:cd:09:2d:41:
+                    3f:58:82:7c:c9:b3:2c:59:03:c2:f7:cd:6f:53:68:
+                    a6:dc:69:8b:f2:8a:80:72:45:ef:ec:f5:8f:64:b0:
+                    c9:9f:73:0d:03:bd:ee:fc:54:3f:72:7f:20:29:5a:
+                    5e:c1:a9:69:7a:c8:d4:a9:d2:db:a3:0d:81:b9:f1:
+                    15:9f:06:7d:9b:0f:85:d9:79:3d:8f:23:74:e5:dd:
+                    12:56:22:79:da:96:c2:93:63:ba:14:7e:6e:43:f9:
+                    72:53:14:af:77:a5:7a:20:dd:a2:da:d4:d7:b5:4f:
+                    ec:09:96:36:6a:e7:12:dd:c8:a0:35:b1:87:62:8e:
+                    77:88:07:e3:b7:03:4f:96:aa:4a:c9:ae:2b:c7:13:
+                    a9:24:c6:46:1f:45:a5:64:2e:ee:b5:29:8d:16:d6:
+                    3e:48:74:c9:1a:46:2d:7e:6f:08:46:eb:12:22:50:
+                    1d:0c:9a:d9:10:eb:27:10:f2:23:c4:49:cf:f2:7a:
+                    46:1f
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            Netscape Comment: 
+                OpenSSL Generated Certificate
+            X509v3 Subject Key Identifier: 
+                D3:B9:FE:14:15:A8:99:F7:A0:E0:8F:FF:BE:13:3A:08:3D:76:9F:A2
+            X509v3 Authority Key Identifier: 
+                keyid:4E:91:DB:F2:DA:67:57:73:81:FA:80:46:32:9B:9C:37:75:3B:86:51
+
+            X509v3 Subject Alternative Name: 
+                DNS:SajaYara, DNS:www.SajaYara.com, DNS:*. SajaYara.com, DNS:SajaYara.com, DNS:www.SajaYara2025.com
+    Signature Algorithm: sha256WithRSAEncryption
+         0e:d6:26:e3:91:38:ce:35:ce:52:09:67:96:20:1b:e9:66:f8:
+         1a:fb:40:af:74:6f:e0:eb:8c:75:5b:10:4e:5d:b1:6d:d4:d3:
+         01:7d:d0:7d:2d:ca:03:54:d4:df:68:e0:eb:23:2f:97:9e:89:
+         d1:9b:42:49:1f:41:7a:d7:3a:75:11:a9:97:55:6f:1b:fd:37:
+         9a:f6:15:bd:5a:1a:6f:6f:85:7e:64:89:0b:a0:bf:d9:e8:e1:
+         c0:d0:54:2e:ee:57:a2:a7:19:7a:93:46:8a:0b:1f:8d:d1:94:
+         26:42:bc:53:bc:67:51:4f:15:71:04:8d:99:42:a2:e5:0e:9f:
+         9d:76:ab:08:00:6d:28:fe:a0:f4:d4:6c:c6:56:51:30:1b:83:
+         80:81:cc:d0:ba:7c:a1:e8:08:d8:39:7f:46:f7:26:a3:07:3a:
+         55:1e:0b:6f:15:63:a5:ae:56:9c:1a:ef:8f:42:ae:70:12:4c:
+         d9:70:87:93:04:93:65:c0:d1:ef:18:09:bf:c1:db:ca:b6:b5:
+         b2:75:60:14:48:07:55:b9:8a:8f:c9:d2:12:1c:58:02:89:f6:
+         60:38:cf:9d:9c:59:cc:36:62:5e:39:7f:4e:e2:6a:3d:21:cd:
+         b5:d0:88:dd:ad:58:8e:03:80:a2:29:a7:85:17:99:4b:8c:eb:
+         fa:e4:4e:8a:49:59:a1:69:ae:2f:e3:61:91:a7:66:46:72:23:
+         eb:53:b4:44:a8:39:06:6e:10:d9:18:95:34:91:01:76:d0:13:
+         56:e9:1d:ed:3d:e0:88:bf:ce:c3:26:c5:b4:5f:cd:f3:78:55:
+         6f:06:39:89:8d:d2:b5:a5:57:22:84:d7:28:1f:74:68:be:75:
+         c9:99:2f:2b:aa:2c:6d:e3:e0:81:74:35:3a:49:c5:bd:59:a4:
+         01:eb:83:bd:5c:07:b5:ca:76:f6:ab:81:7f:48:6f:2a:ae:c0:
+         ba:74:e0:f5:cd:71:5f:0d:9d:fc:52:a0:51:69:d2:88:f5:c3:
+         37:3a:8f:a7:38:49:cc:b1:05:c1:99:5e:b7:01:71:ca:64:01:
+         c0:23:ac:9e:d1:da:93:40:29:86:99:93:1c:91:fc:d6:2a:21:
+         5d:44:07:bc:97:08:7c:4a:de:73:87:5d:c8:c7:49:c3:99:60:
+         4d:bb:6a:fc:f3:39:ef:aa:8a:13:d4:42:b8:b9:0c:5c:36:46:
+         3b:f7:c3:b8:bd:1c:c9:59:66:1a:3d:7f:31:23:5b:6f:7c:5b:
+         a1:0a:d5:b4:02:0e:5f:1f:84:02:37:a5:0c:0f:2c:e3:2c:c3:
+         6c:4b:47:49:ee:af:d6:33:6c:e2:53:87:fc:64:92:e4:45:f2:
+         6d:a0:3d:be:61:55:58:1b
+-----BEGIN CERTIFICATE-----
+MIIFLjCCAxagAwIBAgICEAEwDQYJKoZIhvcNAQELBQAwgYoxCzAJBgNVBAYTAlBT
+MRIwEAYDVQQIDAlXZXN0IEJhbmsxETAPBgNVBAcMCFJhbWFsbGFoMRAwDgYDVQQK
+DAdCaXJ6ZWl0MQwwCgYDVQQLDANCWlUxETAPBgNVBAMMCFNhamFZYXJhMSEwHwYJ
+KoZIhvcNAQkBFhJTYWphWWFyYUBnbWFpbC5jb20wHhcNMjUxMjI5MTM0NDU5WhcN
+MzUxMjI3MTM0NDU5WjBOMQswCQYDVQQGEwJQUzESMBAGA1UECAwJV2VzdCBCYW5r
+MRAwDgYDVQQKDAdCaXJ6ZWl0MRkwFwYDVQQDDBB3d3cuU2FqYVlhcmEuY29tMIIB
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyJlxkptM4wbJtnOnGKuMtB2b
+PzyuXXYNpVbM9jqopQTfZdPRFdLtFdnK+5tKrnDJYCq6iCXQ+m1nzM1Cj3XN/Xie
+9j3Y/c0JLUE/WIJ8ybMsWQPC981vU2im3GmL8oqAckXv7PWPZLDJn3MNA73u/FQ/
+cn8gKVpewalpesjUqdLbow2BufEVnwZ9mw+F2Xk9jyN05d0SViJ52pbCk2O6FH5u
+Q/lyUxSvd6V6IN2i2tTXtU/sCZY2aucS3cigNbGHYo53iAfjtwNPlqpKya4rxxOp
+JMZGH0WlZC7utSmNFtY+SHTJGkYtfm8IRusSIlAdDJrZEOsnEPIjxEnP8npGHwID
+AQABo4HYMIHVMAkGA1UdEwQCMAAwLAYJYIZIAYb4QgENBB8WHU9wZW5TU0wgR2Vu
+ZXJhdGVkIENlcnRpZmljYXRlMB0GA1UdDgQWBBTTuf4UFaiZ96Dgj/++EzoIPXaf
+ojAfBgNVHSMEGDAWgBROkdvy2mdXc4H6gEYym5w3dTuGUTBaBgNVHREEUzBRgghT
+YWphWWFyYYIQd3d3LlNhamFZYXJhLmNvbYIPKi4gU2FqYVlhcmEuY29tggxTYWph
+WWFyYS5jb22CFHd3dy5TYWphWWFyYTIwMjUuY29tMA0GCSqGSIb3DQEBCwUAA4IC
+AQAO1ibjkTjONc5SCWeWIBvpZvga+0CvdG/g64x1WxBOXbFt1NMBfdB9LcoDVNTf
+aODrIy+XnonRm0JJH0F61zp1EamXVW8b/Tea9hW9Whpvb4V+ZIkLoL/Z6OHA0FQu
+7leipxl6k0aKCx+N0ZQmQrxTvGdRTxVxBI2ZQqLlDp+ddqsIAG0o/qD01GzGVlEw
+G4OAgczQunyh6AjYOX9G9yajBzpVHgtvFWOlrlacGu+PQq5wEkzZcIeTBJNlwNHv
+GAm/wdvKtrWydWAUSAdVuYqPydISHFgCifZgOM+dnFnMNmJeOX9O4mo9Ic210Ijd
+rViOA4CiKaeFF5lLjOv65E6KSVmhaa4v42GRp2ZGciPrU7REqDkGbhDZGJU0kQF2
+0BNW6R3tPeCIv87DJsW0X83zeFVvBjmJjdK1pVcihNcoH3RovnXJmS8rqixt4+CB
+dDU6ScW9WaQB64O9XAe1ynb2q4F/SG8qrsC6dOD1zXFfDZ38UqBRadKI9cM3Oo+n
+OEnMsQXBmV63AXHKZAHAI6ye0dqTQCmGmZMckfzWKiFdRAe8lwh8St5zh13Ix0nD
+mWBNu2r88znvqooT1EK4uQxcNkY798O4vRzJWWYaPX8xI1tvfFuhCtW0Ag5fH4QC
+N6UMDyzjLMNsS0dJ7q/WM2ziU4f8ZJLkRfJtoD2+YVVYGw==
+-----END CERTIFICATE-----

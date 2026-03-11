@@ -1,0 +1,104 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 4100 (0x1004)
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=PS, ST=West Bank, L=Ramallah, O=Birzeit, OU=BZU, CN=SajaYara/emailAddress=SajaYara@gmail.com
+        Validity
+            Not Before: Dec 29 14:53:49 2025 GMT
+            Not After : Dec 29 14:53:49 2026 GMT
+        Subject: C=PS, ST=West Bank, O=Birzeit, CN=httpbin.org
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                RSA Public-Key: (2048 bit)
+                Modulus:
+                    00:97:97:e3:5e:5c:b0:6f:af:38:3b:04:39:3a:13:
+                    34:82:94:0a:3b:3e:da:e9:5a:75:45:3c:cd:5a:79:
+                    27:39:81:9f:79:70:77:12:44:7c:19:22:5d:7a:d8:
+                    7f:c7:4e:d8:48:cb:b6:92:be:89:29:6e:c4:2e:a4:
+                    11:6e:ec:fc:10:e8:51:b4:65:be:11:c8:0e:2c:ff:
+                    e1:e5:45:5b:0a:cf:af:b3:8b:bf:ee:77:ee:03:cd:
+                    f7:0b:4a:05:08:ba:13:59:2a:58:3f:ea:a8:8b:ea:
+                    9c:47:97:5d:71:aa:71:e4:8d:12:61:01:56:7e:3c:
+                    df:8e:e2:d7:8a:e0:11:2d:b6:b8:e3:f3:03:37:ef:
+                    d3:b2:54:b2:f0:e2:5f:67:2c:42:5e:c6:a6:ae:fe:
+                    69:d2:b4:a2:09:37:13:6c:5e:6a:75:9a:f8:e2:6d:
+                    bf:1d:9e:c7:48:02:85:39:18:03:db:12:a5:35:5f:
+                    eb:a2:5d:a0:bf:19:52:f2:fd:73:52:af:69:24:69:
+                    c5:6b:39:e2:58:83:68:32:85:af:82:fc:03:c8:70:
+                    28:5d:9f:6f:ff:05:d2:27:72:12:c3:58:ed:e1:36:
+                    d7:ab:e0:56:b6:b3:06:e8:27:e6:5d:81:3a:73:74:
+                    31:27:18:2c:29:bd:2a:7c:ba:c2:7d:49:d3:0b:28:
+                    38:47
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            Netscape Comment: 
+                OpenSSL Generated Certificate
+            X509v3 Subject Key Identifier: 
+                EC:5C:C0:12:C8:20:D2:1F:A3:2B:E8:6B:60:50:2D:BA:12:03:59:19
+            X509v3 Authority Key Identifier: 
+                keyid:4E:91:DB:F2:DA:67:57:73:81:FA:80:46:32:9B:9C:37:75:3B:86:51
+
+            X509v3 Subject Alternative Name: 
+                DNS:httpbin.org, DNS:www.httpbin.org
+    Signature Algorithm: sha256WithRSAEncryption
+         50:22:f3:f3:55:46:0b:ee:8d:8e:96:7c:24:6b:42:1a:56:a8:
+         2e:35:21:ea:c3:b4:8a:a9:10:c4:7c:1e:0e:c2:7f:84:5a:5a:
+         e6:88:87:ce:8c:cc:e1:31:cf:14:db:ef:c4:4b:a8:85:48:7d:
+         75:7e:5c:43:a5:3a:ad:34:bb:ff:ba:d9:b7:4f:2b:dc:a4:d8:
+         f5:a2:c3:1e:39:92:e6:65:86:a5:ef:32:b0:97:d1:75:fa:89:
+         e7:20:f7:9a:c4:51:c2:d5:6c:c3:c2:a2:cb:8f:c7:17:af:19:
+         b1:36:04:13:a0:7c:54:6d:fe:a9:31:02:9d:7c:16:9c:65:2c:
+         6c:6d:17:2a:4d:21:b7:5c:67:5f:ca:4c:28:67:41:36:a0:87:
+         ef:6f:66:dc:ca:76:6b:bd:b1:81:2d:dc:7c:25:49:e5:98:7c:
+         b0:49:97:18:05:6d:62:70:92:64:f6:f5:96:29:a4:85:e4:ac:
+         58:14:6a:bd:39:22:1d:d2:3d:5e:f0:09:58:c4:00:50:f2:11:
+         ed:a0:9c:5a:50:f4:c1:ff:85:6d:7e:70:69:9e:5b:76:91:97:
+         b9:0b:5e:4d:f5:2e:4b:f1:a1:0f:9d:38:7d:6b:74:36:c2:78:
+         d6:f5:95:77:a6:da:80:c5:61:14:9c:7b:a3:9f:27:78:02:1a:
+         93:17:95:ce:26:eb:6a:56:f5:87:8f:16:48:61:7b:f9:90:f6:
+         e2:30:a6:a0:8d:d4:25:61:82:d9:fa:d6:43:2e:d0:6f:65:c2:
+         13:83:89:2e:85:b2:3e:7b:97:4f:ee:11:26:07:59:40:0b:2c:
+         1f:23:d1:f7:a1:e9:2e:76:eb:92:0c:7d:1a:f1:ee:09:05:aa:
+         04:d0:d6:0d:9a:50:6b:f2:94:c9:42:cf:c9:08:79:da:4a:a9:
+         a2:ad:ed:d0:cf:47:5b:ff:7a:d2:63:a0:91:3d:28:5d:38:1a:
+         a2:dc:60:5f:96:14:c9:00:94:4d:8b:7a:00:b7:57:61:a1:a0:
+         c7:af:6d:1e:8f:5c:f8:67:25:b2:b4:bd:b9:0a:ec:13:43:b2:
+         66:f4:19:5b:98:dd:a8:87:04:c3:c1:10:15:90:7e:7c:f4:67:
+         7c:b1:b7:80:62:b5:8a:26:12:4b:ca:c8:72:04:28:67:95:d8:
+         76:43:14:3d:af:dd:69:33:6d:54:57:e1:67:27:9e:15:54:fd:
+         27:86:c2:8d:09:a5:fb:38:1c:68:e0:b9:5e:1a:9e:bb:ea:79:
+         db:20:df:bf:02:c8:9c:6d:0b:aa:45:f9:6e:a4:02:9a:b4:2b:
+         24:bc:94:1b:0d:57:c1:e1:35:04:30:fd:b0:20:6c:9b:56:e8:
+         68:48:31:ba:ac:19:60:0f
+-----BEGIN CERTIFICATE-----
+MIIE9jCCAt6gAwIBAgICEAQwDQYJKoZIhvcNAQELBQAwgYoxCzAJBgNVBAYTAlBT
+MRIwEAYDVQQIDAlXZXN0IEJhbmsxETAPBgNVBAcMCFJhbWFsbGFoMRAwDgYDVQQK
+DAdCaXJ6ZWl0MQwwCgYDVQQLDANCWlUxETAPBgNVBAMMCFNhamFZYXJhMSEwHwYJ
+KoZIhvcNAQkBFhJTYWphWWFyYUBnbWFpbC5jb20wHhcNMjUxMjI5MTQ1MzQ5WhcN
+MjYxMjI5MTQ1MzQ5WjBJMQswCQYDVQQGEwJQUzESMBAGA1UECAwJV2VzdCBCYW5r
+MRAwDgYDVQQKDAdCaXJ6ZWl0MRQwEgYDVQQDDAtodHRwYmluLm9yZzCCASIwDQYJ
+KoZIhvcNAQEBBQADggEPADCCAQoCggEBAJeX415csG+vODsEOToTNIKUCjs+2ula
+dUU8zVp5JzmBn3lwdxJEfBkiXXrYf8dO2EjLtpK+iSluxC6kEW7s/BDoUbRlvhHI
+Diz/4eVFWwrPr7OLv+537gPN9wtKBQi6E1kqWD/qqIvqnEeXXXGqceSNEmEBVn48
+347i14rgES22uOPzAzfv07JUsvDiX2csQl7Gpq7+adK0ogk3E2xeanWa+OJtvx2e
+x0gChTkYA9sSpTVf66JdoL8ZUvL9c1KvaSRpxWs54liDaDKFr4L8A8hwKF2fb/8F
+0idyEsNY7eE216vgVrazBugn5l2BOnN0MScYLCm9Kny6wn1J0wsoOEcCAwEAAaOB
+pTCBojAJBgNVHRMEAjAAMCwGCWCGSAGG+EIBDQQfFh1PcGVuU1NMIEdlbmVyYXRl
+ZCBDZXJ0aWZpY2F0ZTAdBgNVHQ4EFgQU7FzAEsgg0h+jK+hrYFAtuhIDWRkwHwYD
+VR0jBBgwFoAUTpHb8tpnV3OB+oBGMpucN3U7hlEwJwYDVR0RBCAwHoILaHR0cGJp
+bi5vcmeCD3d3dy5odHRwYmluLm9yZzANBgkqhkiG9w0BAQsFAAOCAgEAUCLz81VG
+C+6NjpZ8JGtCGlaoLjUh6sO0iqkQxHweDsJ/hFpa5oiHzozM4THPFNvvxEuohUh9
+dX5cQ6U6rTS7/7rZt08r3KTY9aLDHjmS5mWGpe8ysJfRdfqJ5yD3msRRwtVsw8Ki
+y4/HF68ZsTYEE6B8VG3+qTECnXwWnGUsbG0XKk0ht1xnX8pMKGdBNqCH729m3Mp2
+a72xgS3cfCVJ5Zh8sEmXGAVtYnCSZPb1limkheSsWBRqvTkiHdI9XvAJWMQAUPIR
+7aCcWlD0wf+FbX5waZ5bdpGXuQteTfUuS/GhD504fWt0NsJ41vWVd6bagMVhFJx7
+o58neAIakxeVzibralb1h48WSGF7+ZD24jCmoI3UJWGC2frWQy7Qb2XCE4OJLoWy
+PnuXT+4RJgdZQAssHyPR96HpLnbrkgx9GvHuCQWqBNDWDZpQa/KUyULPyQh52kqp
+oq3t0M9HW/960mOgkT0oXTgaotxgX5YUyQCUTYt6ALdXYaGgx69tHo9c+GclsrS9
+uQrsE0OyZvQZW5jdqIcEw8EQFZB+fPRnfLG3gGK1iiYSS8rIcgQoZ5XYdkMUPa/d
+aTNtVFfhZyeeFVT9J4bCjQml+zgcaOC5Xhqeu+p52yDfvwLInG0LqkX5bqQCmrQr
+JLyUGw1XweE1BDD9sCBsm1boaEgxuqwZYA8=
+-----END CERTIFICATE-----
